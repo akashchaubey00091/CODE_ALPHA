@@ -1,0 +1,6 @@
+{
+  "name": "E-Commerce Store & Dashboard",
+  "description": "A full-stack e-commerce site with product listings, shopping cart, order processing, user registration, and a real-time merchant analytics dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
