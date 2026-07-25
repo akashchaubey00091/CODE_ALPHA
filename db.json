@@ -1,0 +1,468 @@
+{
+  "users": [
+    {
+      "id": "user-4",
+      "email": "akash.chaubey@gmail.com",
+      "username": "Akash kumar Chaubey",
+      "passwordHash": "akash123",
+      "role": "admin",
+      "createdAt": "2026-07-05T12:2:00Z"
+    },
+    {
+      "id": "user-demo",
+      "email": "demo@user.com",
+      "username": "demo",
+      "passwordHash": "demo123",
+      "role": "user",
+      "createdAt": "2026-07-02T10:00:00Z"
+    },
+    {
+      "id": "user-3",
+      "email": "john.doe@gmail.com",
+      "username": "John Doe",
+      "passwordHash": "john123",
+      "role": "user",
+      "createdAt": "2026-07-05T14:22:00Z"
+    },
+    {
+      "id": "user-admin",
+      "email": "admin@store.com",
+      "username": "admin",
+      "passwordHash": "admin123",
+      "role": "admin",
+      "createdAt": "2026-07-01T08:00:00Z"
+    }
+  ],
+  "products": [
+    {
+      "id": "prod-1",
+      "name": "Apex Performance Running Shoes",
+      "description": "Engineered with high-rebound cushioning and a breathable mesh upper, the Apex Runner is designed for ultimate distance comfort and speed. Featuring a durable carbon-rubber outsole for high traction.",
+      "price": 129.99,
+      "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&auto=format&fit=crop&q=80",
+      "category": "Footwear",
+      "rating": 4.8,
+      "numReviews": 3,
+      "countInStock": 13,
+      "featured": true,
+      "reviews": [
+        {
+          "id": "rev-1",
+          "name": "John Doe",
+          "rating": 5,
+          "comment": "Most comfortable runners I've ever owned. Lightweight and super responsive!",
+          "createdAt": "2026-07-10T14:30:00Z"
+        },
+        {
+          "id": "rev-2",
+          "name": "Sarah Connor",
+          "rating": 4.5,
+          "comment": "Great fit and supportive. Perfect for long training sessions.",
+          "createdAt": "2026-07-12T09:15:00Z"
+        },
+        {
+          "id": "rev-3",
+          "name": "Miles Dyson",
+          "rating": 5,
+          "comment": "Futuristic comfort. Fits like a glove.",
+          "createdAt": "2026-07-15T18:22:00Z"
+        }
+      ]
+    },
+    {
+      "id": "prod-2",
+      "name": "Elite Chronograph Sport Watch",
+      "description": "A precision timekeeper meeting luxury aesthetics. Features sub-dials for seconds, minutes, and hours, dynamic tachymeter bezel, premium water-resistant stainless steel casing, and a genuine leather strap.",
+      "price": 249.99,
+      "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600&auto=format&fit=crop&q=80",
+      "category": "Accessories",
+      "rating": 4.6,
+      "numReviews": 2,
+      "countInStock": 7,
+      "featured": true,
+      "reviews": [
+        {
+          "id": "rev-4",
+          "name": "Tony Stark",
+          "rating": 5,
+          "comment": "Elegant, sturdy, and extremely precise. Excellent craftsmanship.",
+          "createdAt": "2026-07-05T11:00:00Z"
+        },
+        {
+          "id": "rev-5",
+          "name": "Bruce Wayne",
+          "rating": 4,
+          "comment": "A solid watch for formal events. Subdued but premium.",
+          "createdAt": "2026-07-08T22:11:00Z"
+        }
+      ]
+    },
+    {
+      "id": "prod-3",
+      "name": "SoundPro ANC Wireless Headphones",
+      "description": "Immerse yourself in high-fidelity sound. Advanced Hybrid Active Noise Cancellation (ANC) blocks out 95% of background noise. Features 40-hour battery life, luxury memory-foam ear cushions, and spatial audio drivers.",
+      "price": 189.99,
+      "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600&auto=format&fit=crop&q=80",
+      "category": "Electronics",
+      "rating": 4.9,
+      "numReviews": 3,
+      "countInStock": 25,
+      "featured": true,
+      "reviews": [
+        {
+          "id": "rev-6",
+          "name": "Clark Kent",
+          "rating": 5,
+          "comment": "I can block out all the noise of the city. Absolute perfection.",
+          "createdAt": "2026-07-13T08:05:00Z"
+        },
+        {
+          "id": "rev-7",
+          "name": "Diana Prince",
+          "rating": 5,
+          "comment": "Stunning frequency response. Crystal clear acoustic clarity.",
+          "createdAt": "2026-07-14T12:30:00Z"
+        },
+        {
+          "id": "rev-8",
+          "name": "Peter Parker",
+          "rating": 4.8,
+          "comment": "Awesome bass and comfort. Highly recommend!",
+          "createdAt": "2026-07-16T15:45:00Z"
+        }
+      ]
+    },
+    {
+      "id": "prod-4",
+      "name": "Activewear Performance Hoodie",
+      "description": "Stay warm while staying active. Engineered with four-way stretch athletic fabric, sweat-wicking moisture management, and tailored fit. Perfect for high-intensity training or casual lounge-wear.",
+      "price": 59.99,
+      "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=600&auto=format&fit=crop&q=80",
+      "category": "Apparel",
+      "rating": 4.4,
+      "numReviews": 2,
+      "countInStock": 4,
+      "reviews": [
+        {
+          "id": "rev-9",
+          "name": "Barry Allen",
+          "rating": 5,
+          "comment": "Stretchy enough for rapid acceleration. Very breathable.",
+          "createdAt": "2026-07-14T19:20:00Z"
+        },
+        {
+          "id": "rev-10",
+          "name": "Wally West",
+          "rating": 3.8,
+          "comment": "Good hoodie, but fits slightly tight around the shoulders.",
+          "createdAt": "2026-07-15T10:10:00Z"
+        }
+      ]
+    },
+    {
+      "id": "prod-5",
+      "name": "Ergonomic Mechanical Keyboard",
+      "description": "Designed for heavy typists and gamers alike. Features tactile hot-swappable mechanical switches, premium PBT keycaps, an integrated magnetic wrist rest, and fully customizable per-key dynamic RGB backlighting.",
+      "price": 149.99,
+      "image": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=600&auto=format&fit=crop&q=80",
+      "category": "Electronics",
+      "rating": 4.7,
+      "numReviews": 2,
+      "countInStock": 12,
+      "reviews": [
+        {
+          "id": "rev-11",
+          "name": "Linus T.",
+          "rating": 5,
+          "comment": "Excellent clicky feedback and build quality. No flex whatsoever.",
+          "createdAt": "2026-07-11T16:00:00Z"
+        },
+        {
+          "id": "rev-12",
+          "name": "Ada Lovelace",
+          "rating": 4.5,
+          "comment": "Extremely pleasing key travel and layout structure.",
+          "createdAt": "2026-07-13T14:40:00Z"
+        }
+      ]
+    },
+    {
+      "id": "prod-6",
+      "name": "Smart Health Fitness Tracker",
+      "description": "Keep tabs on your well-being. Built-in photoplethysmogram heart rate sensor, skin temperature tracking, sleep cycle analyzer, and integrated GPS tracker. Synced notifications with standard smartphones.",
+      "price": 79.99,
+      "image": "https://images.unsplash.com/photo-1575311373937-040b8e1fd5b6?w=600&auto=format&fit=crop&q=80",
+      "category": "Electronics",
+      "rating": 4.2,
+      "numReviews": 2,
+      "countInStock": 2,
+      "reviews": [
+        {
+          "id": "rev-13",
+          "name": "Hal Jordan",
+          "rating": 4.5,
+          "comment": "Accurate step counting. Battery easily lasts 7 days.",
+          "createdAt": "2026-07-09T08:33:00Z"
+        },
+        {
+          "id": "rev-14",
+          "name": "Carol Ferris",
+          "rating": 4,
+          "comment": "Functional, light weight, but the charger is proprietary.",
+          "createdAt": "2026-07-12T17:15:00Z"
+        }
+      ]
+    },
+    {
+      "id": "prod-7",
+      "name": "Minimalist Full-Grain Leather Wallet",
+      "description": "Handcrafted from top-tier full-grain hide, this slim wallet features RFID blocking protection, space for up to 8 credit cards, and a heavy-duty stainless steel integrated money clip.",
+      "price": 39.99,
+      "image": "https://images.unsplash.com/photo-1627124765135-56a647d78ce4?w=600&auto=format&fit=crop&q=80",
+      "category": "Accessories",
+      "rating": 4.5,
+      "numReviews": 2,
+      "countInStock": 30,
+      "reviews": [
+        {
+          "id": "rev-15",
+          "name": "Arthur Dent",
+          "rating": 4,
+          "comment": "Nice leather smell. Fits perfectly in the front pocket.",
+          "createdAt": "2026-07-15T12:00:00Z"
+        },
+        {
+          "id": "rev-16",
+          "name": "Ford Prefect",
+          "rating": 5,
+          "comment": "Incredibly compact, yet holds all my intergalactic credentials.",
+          "createdAt": "2026-07-16T11:45:00Z"
+        }
+      ]
+    },
+    {
+      "id": "prod-8",
+      "name": "Durable Weatherproof Trail Backpack",
+      "description": "A rugged companion for wilderness exploration or urban commuting. Made from waterproof 1000D Cordura, features ergonomic weight-distributing padded shoulder straps, dual bottle pouches, and a padded 16-inch laptop pocket.",
+      "price": 89.99,
+      "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=600&auto=format&fit=crop&q=80",
+      "category": "Accessories",
+      "rating": 4.7,
+      "numReviews": 3,
+      "countInStock": 18,
+      "reviews": [
+        {
+          "id": "rev-17",
+          "name": "Steve Rogers",
+          "rating": 5,
+          "comment": "Extremely tough. Survived several hazardous hiking trips perfectly.",
+          "createdAt": "2026-07-06T15:30:00Z"
+        },
+        {
+          "id": "rev-18",
+          "name": "Sam Wilson",
+          "rating": 4.8,
+          "comment": "Comfortable harness. Doesn't shift even during light running.",
+          "createdAt": "2026-07-09T09:20:00Z"
+        },
+        {
+          "id": "rev-19",
+          "name": "Bucky Barnes",
+          "rating": 4.2,
+          "comment": "Heavy-duty zippers are great. Excellent capacity.",
+          "createdAt": "2026-07-11T18:10:00Z"
+        }
+      ]
+    }
+  ],
+  "orders": [
+    {
+      "id": "order-1005",
+      "userId": "user-simulated",
+      "username": "Arthur Curry",
+      "orderItems": [
+        {
+          "id": "prod-1",
+          "name": "Apex Performance Running Shoes",
+          "quantity": 2,
+          "price": 129.99,
+          "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&auto=format&fit=crop&q=80"
+        }
+      ],
+      "shippingAddress": "Bag End, Underhill, Shire",
+      "paymentMethod": "PayPal",
+      "itemsPrice": 259.98,
+      "shippingPrice": 0,
+      "taxPrice": 20.8,
+      "totalPrice": 280.78,
+      "isPaid": true,
+      "paidAt": "2026-07-20T19:55:42.987Z",
+      "isDelivered": false,
+      "status": "Processing",
+      "createdAt": "2026-07-20T19:55:42.987Z"
+    },
+    {
+      "id": "order-1004",
+      "userId": "user-simulated",
+      "username": "Steve Rogers",
+      "orderItems": [
+        {
+          "id": "prod-2",
+          "name": "Elite Chronograph Sport Watch",
+          "quantity": 1,
+          "price": 249.99,
+          "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600&auto=format&fit=crop&q=80"
+        }
+      ],
+      "shippingAddress": "Wayne Manor, Gotham City",
+      "paymentMethod": "Credit Card",
+      "itemsPrice": 249.99,
+      "shippingPrice": 0,
+      "taxPrice": 20,
+      "totalPrice": 269.99,
+      "isPaid": true,
+      "paidAt": "2026-07-20T19:55:25.579Z",
+      "isDelivered": false,
+      "status": "Pending",
+      "createdAt": "2026-07-20T19:55:25.579Z"
+    },
+    {
+      "id": "order-1001",
+      "userId": "user-3",
+      "username": "John Doe",
+      "orderItems": [
+        {
+          "id": "prod-1",
+          "name": "Apex Performance Running Shoes",
+          "quantity": 1,
+          "price": 129.99,
+          "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&auto=format&fit=crop&q=80"
+        },
+        {
+          "id": "prod-7",
+          "name": "Minimalist Full-Grain Leather Wallet",
+          "quantity": 1,
+          "price": 39.99,
+          "image": "https://images.unsplash.com/photo-1627124765135-56a647d78ce4?w=600&auto=format&fit=crop&q=80"
+        }
+      ],
+      "shippingAddress": "221B Baker St, London, UK",
+      "paymentMethod": "Credit Card",
+      "itemsPrice": 169.98,
+      "shippingPrice": 10,
+      "taxPrice": 13.6,
+      "totalPrice": 193.58,
+      "isPaid": true,
+      "paidAt": "2026-07-14T14:32:00Z",
+      "isDelivered": true,
+      "deliveredAt": "2026-07-17T11:20:00Z",
+      "status": "Delivered",
+      "createdAt": "2026-07-14T14:30:00Z"
+    },
+    {
+      "id": "order-1002",
+      "userId": "user-demo",
+      "username": "demo",
+      "orderItems": [
+        {
+          "id": "prod-3",
+          "name": "SoundPro ANC Wireless Headphones",
+          "quantity": 1,
+          "price": 189.99,
+          "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600&auto=format&fit=crop&q=80"
+        }
+      ],
+      "shippingAddress": "1600 Amphitheatre Pkwy, Mountain View, CA",
+      "paymentMethod": "PayPal",
+      "itemsPrice": 189.99,
+      "shippingPrice": 0,
+      "taxPrice": 15.2,
+      "totalPrice": 205.19,
+      "isPaid": true,
+      "paidAt": "2026-07-16T16:00:00Z",
+      "isDelivered": false,
+      "status": "Processing",
+      "createdAt": "2026-07-16T15:45:00Z"
+    },
+    {
+      "id": "order-1003",
+      "userId": "user-3",
+      "username": "John Doe",
+      "orderItems": [
+        {
+          "id": "prod-5",
+          "name": "Ergonomic Mechanical Keyboard",
+          "quantity": 1,
+          "price": 149.99,
+          "image": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=600&auto=format&fit=crop&q=80"
+        }
+      ],
+      "shippingAddress": "221B Baker St, London, UK",
+      "paymentMethod": "Credit Card",
+      "itemsPrice": 149.99,
+      "shippingPrice": 10,
+      "taxPrice": 12,
+      "totalPrice": 171.99,
+      "isPaid": false,
+      "isDelivered": false,
+      "status": "Pending",
+      "createdAt": "2026-07-17T18:30:00Z"
+    }
+  ],
+  "activities": [
+    {
+      "id": "act-1784578457479",
+      "type": "user",
+      "message": "User 'Akash kumar Chaubey' role updated to 'admin'",
+      "time": "2026-07-20T20:14:17.479Z"
+    },
+    {
+      "id": "act-1784577342989",
+      "type": "order",
+      "message": "Simulated Order #order-1005 placed by Arthur Curry ($280.78)",
+      "time": "2026-07-20T19:55:42.989Z"
+    },
+    {
+      "id": "act-1784577325580",
+      "type": "order",
+      "message": "Simulated Order #order-1004 placed by Steve Rogers ($269.99)",
+      "time": "2026-07-20T19:55:25.580Z"
+    },
+    {
+      "id": "act-1",
+      "type": "user",
+      "message": "New user John Doe registered",
+      "time": "2026-07-05T14:22:00Z"
+    },
+    {
+      "id": "act-2",
+      "type": "order",
+      "message": "Order #1001 placed by John Doe ($193.58)",
+      "time": "2026-07-14T14:30:00Z"
+    },
+    {
+      "id": "act-3",
+      "type": "order",
+      "message": "Order #1002 placed by demo ($205.19)",
+      "time": "2026-07-16T15:45:00Z"
+    },
+    {
+      "id": "act-4",
+      "type": "order",
+      "message": "Order #1003 placed by John Doe ($171.99)",
+      "time": "2026-07-17T18:30:00Z"
+    },
+    {
+      "id": "act-5",
+      "type": "stock",
+      "message": "Product 'Activewear Performance Hoodie' is low on stock (4 remaining)",
+      "time": "2026-07-18T09:00:00Z"
+    },
+    {
+      "id": "act-6",
+      "type": "stock",
+      "message": "Product 'Smart Health Fitness Tracker' is low on stock (2 remaining)",
+      "time": "2026-07-18T10:15:00Z"
+    }
+  ]
+}
